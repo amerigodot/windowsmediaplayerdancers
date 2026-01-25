@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  /* Essential for transparent windows */
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  user-select: none;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Make the whole character draggable, or use a handle */
+.dancer-container {
+  -webkit-app-region: drag;
+  cursor: grab;
+  transition: transform 0.1s;
+}
+
+.dancer-container:active {
+  cursor: grabbing;
+  transform: scale(0.98);
+}
+
+.controls-trigger {
+  -webkit-app-region: no-drag;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  /* Reduced active area */
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  /* visual placement */
+  padding-bottom: 20px;
+  box-sizing: border-box;
+  z-index: 1000;
+}
+
+.controls {
+  -webkit-app-region: no-drag;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  padding: 10px;
+  border-radius: 20px;
+  display: flex;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: auto;
+}
+
+.controls-trigger:hover .controls,
+.controls:hover {
+  /* Double check to ensure it stays open if directly hovered */
+  opacity: 1;
+}
+
+button {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.4);
+}

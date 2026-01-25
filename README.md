@@ -1,0 +1,62 @@
+# Ethereal Hawking Dancers
+
+A desktop companion application for macOS featuring looping, transparent dancing characters that live on your screen.
+
+## Features
+
+- **Transparent Frameless Window**: Dancers appear to float directly on your desktop.
+- **Looping Animations**: Seamlessly looping dance moves for various characters.
+- **Interactive Controls**: Hover over the bottom of the dancer to reveal character selection controls.
+- **Draggable**: Click and drag the dancer to position them anywhere on your screen.
+- **Custom Transparency**: Advanced alpha masking to ensure perfect cutouts for characters with black clothing.
+
+## Characters
+
+- **Shermin** (Cheerleader)
+- **Wade** (Breakdancer)
+- **Amanda** (Urbandancer)
+- **Cobey** (Modern Salsa)
+- **Daniel** (Latin Jumper)
+- **Jarvis** (Hiphop)
+- **Jerome** (Acrobatic)
+- **Seth** (Exercise)
+
+## Technology Stack
+
+- **Electron**: For the transparent desktop window environment.
+- **React**: For the UI and character rendering.
+- **Vite**: For fast build tooling.
+- **FFmpeg**: Used for processing legacy video assets into modern transparent WebM format.
+
+## Development
+
+### Prerequisites
+
+- Node.js (v16+)
+- npm
+
+### Installation
+
+1.  Clone the repository.
+2.  Install dependencies:
+    ```bash
+    npm install
+    ```
+
+### Running Locally
+
+```bash
+npm run electron:dev
+```
+
+### video Processing
+
+If you have raw AVI/DA2/DN2 files in an `All dancers` directory, you can re-process them using the included script (requires ffmpeg):
+
+```bash
+bash process_dancers.sh
+```
+
+## License
+
+ISC
