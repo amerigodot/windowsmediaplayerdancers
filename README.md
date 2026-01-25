@@ -1,6 +1,6 @@
-# Ethereal Hawking Dancers
+# Windows Media Player Dancers for MacOs
 
-A desktop companion application for macOS featuring looping, transparent dancing characters that live on your screen.
+A desktop companion application for macOS featuring looping, transparent dancing characters from Windows Media Player that live on your screen.
 
 ## Features
 
@@ -20,6 +20,14 @@ A desktop companion application for macOS featuring looping, transparent dancing
 - **Jarvis** (Hiphop)
 - **Jerome** (Acrobatic)
 - **Seth** (Exercise)
+
+## Dancers Preview
+
+| Shermin | Wade | Amanda | Cobey |
+| :---: | :---: | :---: | :---: |
+| <img src="public/dancers/preview_shermin.png" width="150" /> | <img src="public/dancers/preview_wade.png" width="150" /> | <img src="public/dancers/preview_amanda.png" width="150" /> | <img src="public/dancers/preview_cobey.png" width="150" /> |
+| **Daniel** | **Jarvis** | **Jerome** | **Seth** |
+| <img src="public/dancers/preview_daniel.png" width="150" /> | <img src="public/dancers/preview_jarvis.png" width="150" /> | <img src="public/dancers/preview_jerome.png" width="150" /> | <img src="public/dancers/preview_seth.png" width="150" /> |
 
 ## Technology Stack
 
