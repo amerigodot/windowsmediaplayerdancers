@@ -67,4 +67,5 @@ bash process_dancers.sh
 
 ## License
 
-ISC
+- **Application Code & FFmpeg Conversion Scripts:** Licensed under the [MIT License](./LICENSE).
+- **Legacy Third-Party Media Assets Carve-Out:** Raw `.Da2`/`.dn2` files and converted `.webm`/`.png` character previews under `All dancers/` and `public/dancers/` are **excluded** from the MIT License and remain the copyrighted/trademarked property of their respective owners (Microsoft Corporation, Warner Bros. Entertainment Inc., and licensors). See [NOTICE](./NOTICE) for details.
