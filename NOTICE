@@ -1,0 +1,22 @@
+Windows Media Player Dancers for macOS — Third-Party Media Asset Exclusion Notice
+Copyright (c) 2026 Amerigo Di Maria
+
+1. Scope of the MIT License (Code Only)
+The MIT License in the root LICENSE file applies strictly and exclusively to
+the original Electron, React, Vite, and shell/FFmpeg conversion source code
+(`electron/`, `src/`, `process_dancers.sh`, `index.html`, `vite.config.js`)
+authored by Amerigo Di Maria.
+
+2. Explicit Carve-Out of Legacy Third-Party Video & Character Assets
+The MIT License DOES NOT APPLY to any video, animation, mask, or preview image
+files located in `All dancers/` (`*.Da2`, `*.da2`, `*.dn2`, `*.Dn2`) or
+`public/dancers/` (`*.webm`, `preview_*.png`).
+
+Those legacy media assets originate from Microsoft Windows XP Plus! Digital
+Media Edition (Microsoft Plus! Dancer) and third-party promotional packs
+(including Microsoft Clippy, Ensemble Studios / Microsoft Age of Mythology
+Arkantos, and Hanna-Barbera / Warner Bros. Scooby-Doo) and remain the exclusive
+copyrighted and trademarked property of Microsoft Corporation, Warner Bros.
+Entertainment Inc., and their respective licensors. No right to sublicense,
+sell, or commercially redistribute those media assets is granted by this
+repository.
